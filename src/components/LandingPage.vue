@@ -16,7 +16,7 @@ const taylAndPixyVisible = ref(false)
 <template>
   <Card>
     <template #content>
-      <!-- TODO Banner goes here?? Or maybe he means the top nav banner -->
+      <img src="/top.png" />
 
       <p>
         For eons the furries have toiled under the thumb of the normies. But on a casual hike through rural Egypt, our
