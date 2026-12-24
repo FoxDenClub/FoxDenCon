@@ -33,11 +33,6 @@ import Card from 'primevue/card'
           <h5>AV Director</h5>
         </div>
         <div>
-          <img src="/staff/placeholder.png" class="w-64 mx-auto" />
-          <h3>Riley Winters</h3>
-          <h5>Registrar</h5>
-        </div>
-        <div>
           <img src="/staff/Cheeto.jpg" class="w-64 mx-auto" />
           <h3>Cheeto</h3>
           <h5>Coalition Defense Force Director</h5>

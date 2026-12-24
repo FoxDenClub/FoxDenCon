@@ -14,18 +14,17 @@ import Card from 'primevue/card'
         categories for which we need volunteers!
       </p>
       <div class="grid grid-flow-row grid-cols-5 gap-4 gap-y-8 justify-around mt-16">
-        <div class="row-span-1 col-span-1"><img src="/icon-dj.png" /></div>
-        <div class="row-span-1 col-span-4">
-          <h4>DJs and Musicians</h4>
-          <p>DJ and musician applications have closed, thank you all for applying!</p>
-        </div>
-
         <div class="row-span-1 col-span-1"><img src="/icon-artists.png" /></div>
         <div class="row-span-1 col-span-4">
           <h4>Con Book Submissions</h4>
           <p>
             The Con Book will feature artwork of all kinds from attendees like you! Do you enjoy writing? Drawing?
-            Photography? Crafting? Submit things you'd like to show off here!
+            Photography? Crafting?
+            <a
+              href="https://docs.google.com/document/d/1Bu-_u1PdDOMp_IQOn_KqIKY89Picyo-OqswrDAf6zPM/edit?tab=t.0"
+              target="_blank"
+              >Submit things you'd like to show off here!</a
+            >
           </p>
         </div>
         <div class="row-span-1 col-span-1"><img src="/icon-panels.png" /></div>
@@ -82,6 +81,11 @@ import Card from 'primevue/card'
               >Apply here!</a
             >
           </p>
+        </div>
+        <div class="row-span-1 col-span-1"><img src="/icon-dj.png" /></div>
+        <div class="row-span-1 col-span-4">
+          <h4>DJs and Musicians</h4>
+          <p>DJ and musician applications have closed, thank you all for applying!</p>
         </div>
       </div>
     </template>
