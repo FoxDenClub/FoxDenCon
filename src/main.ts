@@ -15,6 +15,7 @@ import Vending from './components/attend/Vending.vue'
 import Venue from './components/attend/Venue.vue'
 import Staff from './components/Staff.vue'
 import VendingPolicies from './components/attend/VendingPolicies.vue'
+import Charity from './components/attend/Charity.vue'
 
 const routes = [
   { path: '/', component: LandingPage },
@@ -27,6 +28,7 @@ const routes = [
   { path: '/vending', component: Vending },
   { path: '/code-of-conduct', component: CodeOfConduct },
   { path: '/vending-policies', component: VendingPolicies },
+  { path: '/charity', component: Charity },
 ]
 
 const router = createRouter({

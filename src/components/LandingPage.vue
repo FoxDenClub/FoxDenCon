@@ -75,6 +75,14 @@ const taylAndPixyVisible = ref(false)
         </Card>
       </div>
 
+      <div class="grid grid-flow-col grid-cols-4 gap-4 items-center">
+        <div class="col-span-1"><img src="/ARRheaderlogo.png" /></div>
+        <div class="col-span-3">
+          <h4>Introducing our charity partner Animal Rescue of the Rockies!</h4>
+          <h4 class="mt-1"><RouterLink to="charity">Learn more</RouterLink></h4>
+        </div>
+      </div>
+
       <h3>Meet your Saviors! (click on them to learn more!)</h3>
       <div class="grid grid-flow-col grid-rows-2 gap-4 justify-around">
         <div class="row-span-1 col-span-3">

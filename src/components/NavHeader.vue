@@ -13,6 +13,7 @@ const items = ref([
     items: [
       { label: 'Theme and Club', route: '/about' },
       { label: 'Staff', route: '/staff' },
+      { label: 'Charity', route: '/charity' },
     ],
   },
   {
